@@ -1,0 +1,4 @@
+ticket_id,subject,description,status,priority,created_at
+TCK-101,VPN drops on reconnect,WireGuard disconnects every 30 minutes on macOS Sequoia.,OPEN,High,2026-12-11T14:20:00Z
+TCK-102,Bad row test,broken,open,low,2026-12-12T08:00:00Z
+TCK-103,SSO login loop,Okta redirects back to login screen when clearing session cookies.,Resolved,Medium,2026-12-12T11:45:00Z

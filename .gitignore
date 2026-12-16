@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environment secrets & local data
+.env
+data/processed/
+
